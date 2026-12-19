@@ -66,7 +66,7 @@ offensive curiosity, defensive discipline.
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" width="50" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://tryhackme.com/p/YOUR_THM_USERNAME" target="_blank">
+  <a href="https://tryhackme.com/p/bilal.khallouk" target="_blank">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
   &nbsp;&nbsp;
