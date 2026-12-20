@@ -12,7 +12,7 @@
 ╚═════╝ ╚═╝╚══════╝╚═╝  ╚═╝╚══════╝    ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═╝
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=21&pause=1300&color=3FB950&center=true&vCenter=true&width=740&lines=Cyber+Security+Researcher;Kernel+drivers+%C2%B7+BYOVD+%C2%B7+Threat+detection;I+build+the+eyes+that+never+close" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=21&pause=1300&color=3FB950&center=true&vCenter=true&width=740&lines=Cyber+Security+Researcher;Kernel+%C2%B7+Threat+detection;I+build+the+eyes+that+never+close" alt="Typing" />
 
 </div>
 
