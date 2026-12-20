@@ -18,11 +18,11 @@
 
 ---
 
-> *Argus Panoptes, the hundred-eyed watchman — when some eyes slept, the others kept watching.*
+> *when some eyes slept, the others kept watching.*
 >
-> **That is what I build — the eyes.**
+> 
 
-offensive curiosity, defensive discipline.
+**Offensive curiosity, Defensive discipline**
 
 ---
 
